@@ -2,6 +2,8 @@
 
 GlassDream 璃梦 — 为 DeepSeek Harness（DSH）打造的液态玻璃主题插件。
 
+**English** — GlassDream is a liquid-glass theme plugin for DeepSeek Harness (DSH): jelly glass, cursor-reactive liquid feedback, fluid background, theme presets and custom fonts. Pure client-side UI.
+
 项目按版本一步步搭建：从主题与流体背景骨架开始，逐层加入果冻玻璃质感、液态触感、底衬导航、SVG 折射、流体性能治理、主题预设、自定义字体与插件界面集成。纯客户端 UI 插件，宿主半 `lib/index.js` 只保留空的 `apply` 供 DSH 加载。
 
 ## 预览
