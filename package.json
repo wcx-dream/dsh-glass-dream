@@ -1,1 +1,51 @@
-ewogICJuYW1lIjogImRzaC1nbGFzcy1kcmVhbSIsCiAgInZlcnNpb24iOiAiMS40Mi4wIiwKICAicHJpdmF0ZSI6IHRydWUsCiAgInR5cGUiOiAibW9kdWxlIiwKICAiZGVzY3JpcHRpb24iOiAiR2xhc3NEcmVhbSDnkoPmoqYg4oCUIOS4uiBEZWVwU2VlayBIYXJuZXNzIOaJk+mAoOeahOa2suaAgeeOu+eSg+S4u+mimOaPkuS7tu+8muaenOWGu+eOu+eSg+OAgea2suaAgeinpuaEn+OAgeW6leihrOWvvOiIquOAgea1geS9k+iDjOaZr+OAgeS4u+mimOmihOiuvuS4juiHquWumuS5ieWtl+S9k+OAgiIsCiAgImtleXdvcmRzIjogWwogICAgImRlZXBzZWVrIiwKICAgICJkZWVwc2Vlay1oYXJuZXNzIiwKICAgICJkc2giLAogICAgImRzaC1wbHVnaW4iLAogICAgInRoZW1lIiwKICAgICJnbGFzcyIsCiAgICAibGlxdWlkLWdsYXNzIiwKICAgICJhcXVhIgogIF0sCiAgIm1haW4iOiAibGliL2luZGV4LmpzIiwKICAiZXhwb3J0cyI6IHsKICAgICIuIjogIi4vbGliL2luZGV4LmpzIiwKICAgICIuL2ludmFyaWFudCI6ICIuL2xpYi9pbnZhcmlhbnQuanMiLAogICAgIi4vY2xpZW50IjogIi4vbGliL2NsaWVudC5qcyIsCiAgICAiLi9jb3JkaXMucGF0Y2gueW1sIjogIi4vY29yZGlzLnBhdGNoLnltbCIsCiAgICAiLi9wYWNrYWdlLmpzb24iOiAiLi9wYWNrYWdlLmpzb24iCiAgfSwKICAiZmlsZXMiOiBbCiAgICAibGliL2NsaWVudC5qcyIsCiAgICAibGliL2luZGV4LmpzIiwKICAgICJsaWIvaW52YXJpYW50LmpzIiwKICAgICJjb3JkaXMucGF0Y2gueW1sIiwKICAgICJSRUFETUUubWQiLAogICAgImRvY3MiCiAgXSwKICAicGVlckRlcGVuZGVuY2llcyI6IHsKICAgICJAZGVlcHNlZWstYWkvY29yZGlzIjogIl40LjAuMSIKICB9LAogICJkc2giOiB7CiAgICAiY2xpZW50IjogewogICAgICAicGxhdGZvcm0iOiAid2ViIiwKICAgICAgImluamVjdCI6IFtdCiAgICB9LAogICAgImJ1bmRsZSI6IHsKICAgICAgInBhdGNoIjogIi4vY29yZGlzLnBhdGNoLnltbCIKICAgIH0KICB9LAogICJsaWNlbnNlIjogIkFHUEwtMy4wLW9ubHkiLAogICJhdXRob3IiOiAiR2xhc3NEcmVhbSDnkoPmoqYiLAogICJzY3JpcHRzIjogewogICAgInNtb2tlIjogIm5vZGUgc2NyaXB0cy9zbW9rZS5tanMiLAogICAgInRlc3QiOiAibm9kZSBzY3JpcHRzL3Ntb2tlLm1qcyIKICB9Cn0K
+{
+  "name": "dsh-glass-dream",
+  "version": "1.42.0",
+  "private": true,
+  "type": "module",
+  "description": "GlassDream 璃梦 — 为 DeepSeek Harness 打造的液态玻璃主题插件：果冻玻璃、液态触感、底衬导航、流体背景、主题预设与自定义字体。",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "glass",
+    "liquid-glass",
+    "aqua"
+  ],
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./invariant": "./lib/invariant.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/client.js",
+    "lib/index.js",
+    "lib/invariant.js",
+    "cordis.patch.yml",
+    "README.md",
+    "docs"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "AGPL-3.0-only",
+  "author": "GlassDream 璃梦",
+  "scripts": {
+    "smoke": "node scripts/smoke.mjs",
+    "test": "node scripts/smoke.mjs"
+  }
+}
